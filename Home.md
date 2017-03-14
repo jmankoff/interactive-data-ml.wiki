@@ -16,5 +16,5 @@ For this assignment you will use the 2015 American Community Survey data set, wh
 - Developing a report documenting your findings
 - Discussing the implications of the results and how ML can help us understand the data better
 
-# Preparatory Work
-You will do the majority of this assignment on your local machine using a Python notebook environment. 
+# Setting up Jupyter on your home machine
+You will do the majority of this assignment on your local machine using a Python notebook environment. To do so, you need to have the appropriate libraries installed. We provide instructions for [setting up Anaconda on your machine](https://github.com/jmankoff/interactive-data-ml/wiki/Setting-up-Anaconda-on-your-home-machine)
