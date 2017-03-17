@@ -1,3 +1,6 @@
+First, go to the VM instances page in compute engine
+
+
 https://developers.google.com/identity/protocols/application-default-credentials?hl=en_US
 create a new service account. 
 make sure that's the account associated with the vm instance
